@@ -30,6 +30,7 @@ fs.writeFileSync(path.join(root, '.kit'), `${name}\n`);
 if (!keep) {
   fs.rmSync(kitsDir, { recursive: true, force: true });
   fs.rmSync(path.join(root, '.github/workflows/kits-check.yml'), { force: true });
+  fs.rmSync(path.join(root, '.github/workflows/kits-preview.yml'), { force: true });
 }
 execSync('node scripts/cms-config.mjs', { stdio: 'inherit' });
 console.log(`\n✓ "${name}" kit installed.${keep ? '' : ' The kits/ folder was removed (this site keeps only what it uses).'}\n  Next: npm run domain -- https://the-domain.org  ·  then make the look the client's own (src/theme.css, brand-dna.md).`);

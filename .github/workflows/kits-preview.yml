@@ -1,0 +1,65 @@
+name: 👀 Preview the three kits on GitHub Pages
+
+# Only in the starter template: builds every kit and publishes them side by side at
+# https://jacquesmofa.github.io/studio-starter/ (hidden from Google).
+# Removed automatically from new sites by "npm run kit -- <name>".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.repository == 'jacquesmofa/studio-starter'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build each kit under /studio-starter/<kit>/
+        run: |
+          mkdir -p site
+          for k in community salon ministry; do
+            node scripts/use-kit.mjs $k --keep
+            BASE_PATH=/studio-starter/$k/ npm run build
+            for f in $(find out -name '*.html' -not -path 'out/admin/*'); do sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' "$f"; done
+            cp out/index.html out/404.html
+            rm -rf out/api out/admin out/.htaccess
+            mv out site/$k
+          done
+          printf 'User-agent: *\nDisallow: /\n' > site/robots.txt
+          touch site/.nojekyll
+          cat > site/index.html <<'HTML'
+          <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Studio starter: the three kits</title>
+          <style>body{margin:0;font-family:system-ui,sans-serif;background:#f4f3ef;color:#1f2328}main{max-width:980px;margin:0 auto;padding:64px 24px}h1{font-size:2.4rem;margin:0 0 8px}p{color:#5a5f66}ul{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:16px}a{display:block;padding:28px;border-radius:14px;background:#fff;border:1px solid #ddd;color:inherit;text-decoration:none}a:hover{border-color:#1f2328}strong{font-size:1.4rem;display:block}span{color:#5a5f66}</style></head>
+          <body><main><h1>Studio starter</h1><p>Three kits on the same engine. Sample content only: every client gets their own design.</p><ul>
+          <li><a href="community/"><strong>Community / charity</strong><span>Programs, events, get involved, gallery</span></a></li>
+          <li><a href="salon/"><strong>Salon / beauty</strong><span>Services and prices, booking, gallery</span></a></li>
+          <li><a href="ministry/"><strong>Church / ministry</strong><span>Service times, sermons, ministries, give</span></a></li>
+          </ul></main></body></html>
+          HTML
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
