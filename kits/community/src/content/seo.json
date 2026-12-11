@@ -1,0 +1,13 @@
+{
+  "site": { "name": "Community Name", "short": "Community Name", "url": "https://example.org", "description": "One sentence on who the organisation serves, what it does and where (120–160 characters).", "image": "", "imageAlt": "", "locale": "en_CA" },
+  "pages": [
+    { "path": "/", "title": "Community Name | What you do, where", "description": "One sentence on who the organisation serves, what it does and where (120–160 characters)." },
+    { "path": "/about", "title": "About us | Community Name", "description": "Our story, mission and the people behind the work. Replace with the organisation's own words (120–160 characters)." },
+    { "path": "/programs", "title": "Programs | Community Name", "description": "Food support, youth mentoring and newcomer settlement: who each program is for and how to join (120–160 characters)." },
+    { "path": "/events", "title": "Events | Community Name", "description": "Upcoming community events: dates, times and places. Everyone is welcome (replace with real wording, 120–160 characters)." },
+    { "path": "/gallery", "title": "Gallery | Community Name", "description": "Photos from our programs and events. Replace with the organisation's own description (120–160 characters long)." },
+    { "path": "/get-involved", "title": "Get involved | Community Name", "description": "Volunteer, donate or partner with us. Every hand makes a difference (replace with real wording, 120–160 characters)." },
+    { "path": "/contact", "title": "Contact | Community Name", "description": "Write to us, call or visit. We answer every message (replace with the organisation's own wording, 120–160 characters)." },
+    { "path": "/privacy", "title": "Privacy | Community Name", "description": "How this website handles the information you send through its forms (replace with the organisation's own policy)." }
+  ]
+}

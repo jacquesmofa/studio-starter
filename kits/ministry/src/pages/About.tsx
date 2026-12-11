@@ -1,0 +1,41 @@
+import PageHero from '../components/PageHero';
+import Img from '../components/Img';
+import { useLang, tr } from '../lib/i18n';
+import team from '../content/team.json';
+
+export default function About() {
+  const { t, lang } = useLang();
+  const a = t.about;
+  return (
+    <>
+      <PageHero kicker={a.hero.kicker} title={a.hero.title} intro={a.hero.intro} />
+      <section className="wrap max-w-3xl py-20">
+        <h2 className="h2">{a.story.title}</h2>
+        <div className="mt-6 space-y-5 text-lg text-ink/85">{a.story.paragraphs.map((p) => <p key={p}>{p}</p>)}</div>
+      </section>
+      <section className="bg-soft py-20">
+        <div className="wrap">
+          <h2 className="h2">{a.beliefs.title}</h2>
+          <dl className="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
+            {a.beliefs.items.map((b) => (
+              <div key={b.title} data-reveal className="border-t-2 border-accent pt-5"><dt className="font-display text-2xl text-ink">{b.title}</dt><dd className="mt-2 text-muted">{b.text}</dd></div>
+            ))}
+          </dl>
+        </div>
+      </section>
+      <section className="wrap py-20">
+        <h2 className="h2">{a.team.title}</h2>
+        <ul className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+          {team.people.map((p, i) => (
+            <li key={i} data-reveal>
+              <Img src={p.photo} alt={p.name} ratio={1.2} width={600} sizes="(min-width: 1024px) 33vw, 50vw" className="aspect-[5/6] w-full rounded-card object-cover" />
+              <h3 className="mt-4 font-display text-2xl text-ink">{p.name}</h3>
+              <p className="font-semibold text-brand">{tr(p.role, lang)}</p>
+              <p className="mt-2 text-muted">{tr(p.bio, lang)}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
+  );
+}

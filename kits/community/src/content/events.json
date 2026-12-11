@@ -1,0 +1,6 @@
+{
+  "items": [
+    { "date": "2027-01-16", "time": "10:00 – 13:00", "title": { "en": "Community food day", "fr": "Journée alimentaire communautaire" }, "place": "Main hall", "description": { "en": "Sample event: replace with a real one, or delete it.", "fr": "Événement exemple : remplacez-le par un vrai, ou supprimez-le." }, "link": "" },
+    { "date": "2027-02-06", "time": "18:00 – 20:00", "title": { "en": "Volunteer welcome evening", "fr": "Soirée d'accueil des bénévoles" }, "place": "Main hall", "description": { "en": "Sample event: replace with a real one, or delete it.", "fr": "Événement exemple : remplacez-le par un vrai, ou supprimez-le." }, "link": "" }
+  ]
+}

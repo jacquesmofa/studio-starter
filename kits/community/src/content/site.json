@@ -1,0 +1,62 @@
+{
+  "name": "Community Name",
+  "logo": "",
+  "heroImage": "",
+  "languages": [
+    "en"
+  ],
+  "contact": {
+    "email": "hello@example.org",
+    "phone": "",
+    "address": "",
+    "mapUrl": "",
+    "hours": ""
+  },
+  "socials": [
+    {
+      "label": "Facebook",
+      "url": "",
+      "icon": "ri-facebook-fill"
+    },
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "ri-instagram-line"
+    },
+    {
+      "label": "YouTube",
+      "url": "",
+      "icon": "ri-youtube-fill"
+    }
+  ],
+  "forms": {
+    "web3formsKey": ""
+  },
+  "donate": {
+    "url": "",
+    "etransfer": ""
+  },
+  "impact": [
+    {
+      "value": "",
+      "label": {
+        "en": "families served last year",
+        "fr": "familles accompagnées l'an dernier"
+      }
+    },
+    {
+      "value": "",
+      "label": {
+        "en": "volunteers",
+        "fr": "bénévoles"
+      }
+    },
+    {
+      "value": "",
+      "label": {
+        "en": "years in the community",
+        "fr": "années dans la communauté"
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "skip": "Aller au contenu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "switchAria": "English version",
+    "notFound": "Cette page n'existe pas.",
+    "backHome": "Retour à l'accueil"
+  },
+  "form": {
+    "name": "Votre nom",
+    "email": "Courriel",
+    "phone": "Téléphone (facultatif)",
+    "message": "Message",
+    "send": "Envoyer",
+    "sending": "Envoi…",
+    "sent": "Merci. Votre message est envoyé et nous vous répondrons bientôt.",
+    "sentEmailApp": "Votre application de courriel s'est ouverte avec votre message : appuyez sur Envoyer.",
+    "unavailable": "Les messages en ligne ne sont pas encore disponibles. Appelez-nous ou passez nous voir."
+  },
+  "gallery": {
+    "open": "Ouvrir la photo"
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "intro": "Comment ce site traite les renseignements que vous nous envoyez.",
+    "paragraphs": [
+      "Quand vous envoyez un formulaire ou un sujet de prière, nous le recevons par courriel. Seule l'équipe pastorale le lit, et nous ne le vendons ni ne le partageons jamais.",
+      "Ce site n'utilise pas de témoins publicitaires. Remplacez ce texte par la politique de l'église."
+    ]
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "sermons": "Prédications",
+    "ministries": "Ministères",
+    "events": "Événements",
+    "give": "Donner",
+    "contact": "Nous visiter",
+    "privacy": "Confidentialité",
+    "cta": "Donner"
+  },
+  "footer": {
+    "tagline": "L'accueil de l'église en une ligne.",
+    "pages": "Pages",
+    "contact": "Visite et contact"
+  },
+  "home": {
+    "hero": {
+      "kicker": "Bienvenue chez vous",
+      "title": "Une famille d'église où chacun a sa place.",
+      "text": "Une ou deux phrases dans les mots de l'église : qui vous êtes et qui vous aimeriez accueillir.",
+      "primary": "Planifier votre visite",
+      "secondary": "Voir une prédication",
+      "imageAlt": "L'assemblée en louange"
+    },
+    "times": "Heures des cultes",
+    "live": "En direct",
+    "sermon": {
+      "kicker": "Dernier message",
+      "title": "Prédication récente",
+      "all": "Toutes les prédications"
+    },
+    "newHere": {
+      "kicker": "Première visite ?",
+      "title": "À quoi vous attendre le dimanche",
+      "items": [
+        {
+          "title": "Venez comme vous êtes",
+          "text": "Pas de code vestimentaire. Venez simplement."
+        },
+        {
+          "title": "Environ 90 minutes",
+          "text": "Louange, un message tiré de la Bible et la prière."
+        },
+        {
+          "title": "Les enfants sont bienvenus",
+          "text": "Des classes pour enfants ont lieu pendant le culte."
+        }
+      ],
+      "button": "Planifier votre visite"
+    },
+    "ministries": {
+      "kicker": "Appartenir",
+      "title": "Trouvez votre place",
+      "all": "Tous les ministères"
+    },
+    "events": {
+      "kicker": "À venir",
+      "title": "Événements",
+      "all": "Tous les événements"
+    },
+    "gallery": {
+      "kicker": "Vie de l'église",
+      "title": "En images"
+    },
+    "give": {
+      "title": "Participez à ce que Dieu fait ici",
+      "text": "Votre générosité garde les portes ouvertes et fait grandir le ministère.",
+      "button": "Donner"
+    }
+  },
+  "about": {
+    "hero": {
+      "kicker": "À propos",
+      "title": "Qui nous sommes",
+      "intro": "L'histoire et l'appel de l'église, en deux phrases."
+    },
+    "story": {
+      "title": "Notre histoire",
+      "paragraphs": [
+        "Les débuts de l'église : les personnes, le lieu, les premières années. Dans les mots de l'église.",
+        "Qui l'église sert aujourd'hui, et sa vision pour les années à venir."
+      ]
+    },
+    "beliefs": {
+      "title": "Ce que nous croyons",
+      "items": [
+        {
+          "title": "La Bible",
+          "text": "Une phrase dans les mots de l'église."
+        },
+        {
+          "title": "Dieu",
+          "text": "Une phrase dans les mots de l'église."
+        },
+        {
+          "title": "Jésus-Christ",
+          "text": "Une phrase dans les mots de l'église."
+        },
+        {
+          "title": "L'Église",
+          "text": "Une phrase dans les mots de l'église."
+        }
+      ]
+    },
+    "team": {
+      "title": "Nos responsables"
+    }
+  },
+  "sermons": {
+    "hero": {
+      "kicker": "Prédications",
+      "title": "Messages",
+      "intro": "Regardez ou réécoutez les messages récents du dimanche."
+    },
+    "play": "Lire",
+    "watch": "Voir sur YouTube",
+    "none": "Les prédications apparaîtront ici bientôt."
+  },
+  "ministries": {
+    "hero": {
+      "kicker": "Ministères",
+      "title": "Appartenir et servir",
+      "intro": "Il y a une place pour chaque âge et chaque don."
+    },
+    "join": "Se joindre",
+    "leader": "Responsable"
+  },
+  "events": {
+    "hero": {
+      "kicker": "Événements",
+      "title": "À venir",
+      "intro": "Cultes, conférences et rencontres. Tout le monde est bienvenu."
+    },
+    "none": "Aucun événement à venir pour le moment. Suivez-nous sur les réseaux sociaux.",
+    "details": "Détails"
+  },
+  "give": {
+    "hero": {
+      "kicker": "Donner",
+      "title": "Générosité",
+      "intro": "Merci de soutenir le ministère de l'église."
+    },
+    "online": {
+      "title": "Donner en ligne",
+      "button": "Donner maintenant"
+    },
+    "etransfer": {
+      "title": "Virement Interac",
+      "text": "Envoyer à"
+    },
+    "person": {
+      "title": "En personne",
+      "text": "Pendant n'importe quel culte, lors de l'offrande."
+    },
+    "none": "Les détails pour donner arrivent bientôt. Renseignez-vous lors d'un culte."
+  },
+  "contact": {
+    "hero": {
+      "kicker": "Nous visiter",
+      "title": "Planifiez votre visite",
+      "intro": "Heures des cultes, adresse et comment nous joindre. Nous serions heureux de vous accueillir."
+    },
+    "details": "Coordonnées",
+    "hours": "Heures du bureau",
+    "times": "Heures des cultes",
+    "formTitle": "Envoyer un message ou un sujet de prière",
+    "topicLabel": "Sujet",
+    "topics": [
+      "Planifier une visite",
+      "Sujet de prière",
+      "Une question",
+      "Autre chose"
+    ]
+  }
+}

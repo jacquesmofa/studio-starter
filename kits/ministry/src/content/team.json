@@ -1,0 +1,40 @@
+{
+  "people": [
+    {
+      "name": "Full name",
+      "role": {
+        "en": "Senior Pastor",
+        "fr": "Pasteur principal"
+      },
+      "photo": "",
+      "bio": {
+        "en": "Two sentences about this leader and their calling.",
+        "fr": "Deux phrases sur ce responsable et son appel."
+      }
+    },
+    {
+      "name": "Full name",
+      "role": {
+        "en": "Associate Pastor",
+        "fr": "Pasteure associée"
+      },
+      "photo": "",
+      "bio": {
+        "en": "Two sentences about this leader and their calling.",
+        "fr": "Deux phrases sur cette responsable et son appel."
+      }
+    },
+    {
+      "name": "Full name",
+      "role": {
+        "en": "Worship Leader",
+        "fr": "Responsable de la louange"
+      },
+      "photo": "",
+      "bio": {
+        "en": "Two sentences about this leader and their calling.",
+        "fr": "Deux phrases sur ce responsable et son appel."
+      }
+    }
+  ]
+}

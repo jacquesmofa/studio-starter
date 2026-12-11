@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "slug": "food-support",
+      "title": { "en": "Food support", "fr": "Aide alimentaire" },
+      "summary": { "en": "Weekly groceries and fresh food for families who need a hand, with dignity and no paperwork maze.", "fr": "Des provisions et des aliments frais chaque semaine pour les familles qui ont besoin d'un coup de main, dans la dignité." },
+      "points": [{ "en": "Who it is for", "fr": "Pour qui" }, { "en": "When and where", "fr": "Quand et où" }, { "en": "How to sign up", "fr": "Comment s'inscrire" }],
+      "image": "",
+      "imageAlt": { "en": "Volunteers packing grocery boxes", "fr": "Des bénévoles préparent des boîtes de provisions" }
+    },
+    {
+      "slug": "youth",
+      "title": { "en": "Youth mentoring", "fr": "Mentorat jeunesse" },
+      "summary": { "en": "After-school support, mentors and safe spaces where young people grow in confidence.", "fr": "Soutien après l'école, mentors et espaces sûrs où les jeunes prennent confiance." },
+      "points": [{ "en": "Ages", "fr": "Âges" }, { "en": "Schedule", "fr": "Horaire" }, { "en": "How to join", "fr": "Comment participer" }],
+      "image": "",
+      "imageAlt": { "en": "A mentor and a teenager working together", "fr": "Un mentor et un adolescent travaillent ensemble" }
+    },
+    {
+      "slug": "newcomers",
+      "title": { "en": "Newcomer settlement", "fr": "Accueil des nouveaux arrivants" },
+      "summary": { "en": "Practical help for new arrivals: paperwork, housing, school, work and a friendly first welcome.", "fr": "Une aide concrète pour les nouveaux arrivants : démarches, logement, école, emploi et un accueil chaleureux." },
+      "points": [{ "en": "Services", "fr": "Services" }, { "en": "Languages spoken", "fr": "Langues parlées" }, { "en": "Book a meeting", "fr": "Prendre rendez-vous" }],
+      "image": "",
+      "imageAlt": { "en": "A family meeting a settlement worker", "fr": "Une famille rencontre une intervenante" }
+    }
+  ]
+}

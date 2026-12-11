@@ -1,0 +1,27 @@
+name: 🧪 Check all three kits build
+
+# Only in the starter template: installs each kit in turn and builds it.
+# Removed automatically from new sites by "npm run kit -- <name>".
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        kit: [community, salon, ministry]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/use-kit.mjs ${{ matrix.kit }} --keep
+      - run: npm run typecheck
+      - run: npm run build

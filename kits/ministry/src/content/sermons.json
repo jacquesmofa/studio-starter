@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "title": "Sermon title", "speaker": "Speaker name", "date": "2026-12-06", "passage": "Book 1:1–10", "youtube": "" },
+    { "title": "Sermon title", "speaker": "Speaker name", "date": "2026-11-29", "passage": "Book 2:1–12", "youtube": "" },
+    { "title": "Sermon title", "speaker": "Speaker name", "date": "2026-11-22", "passage": "Book 3:1–8", "youtube": "" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "photos": [
+    { "src": "", "alt": { "en": "Photo 1 description", "fr": "Description de la photo 1" } },
+    { "src": "", "alt": { "en": "Photo 2 description", "fr": "Description de la photo 2" } },
+    { "src": "", "alt": { "en": "Photo 3 description", "fr": "Description de la photo 3" } },
+    { "src": "", "alt": { "en": "Photo 4 description", "fr": "Description de la photo 4" } },
+    { "src": "", "alt": { "en": "Photo 5 description", "fr": "Description de la photo 5" } },
+    { "src": "", "alt": { "en": "Photo 6 description", "fr": "Description de la photo 6" } }
+  ]
+}

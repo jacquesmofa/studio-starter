@@ -1,0 +1,15 @@
+/* Starter tokens (Community kit): deliberately plain. Replace with the client's own palette and fonts
+   from brand-dna.md before anything else. Colours are "R G B" so Tailwind can add transparency. */
+:root {
+  --ink: 24 33 38;
+  --paper: 255 255 255;
+  --soft: 241 244 243;
+  --line: 214 221 219;
+  --muted: 84 96 101;
+  --brand: 17 94 89;
+  --brand-ink: 255 255 255;
+  --accent: 224 168 46;
+  --radius: 14px;
+  --font-display: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}

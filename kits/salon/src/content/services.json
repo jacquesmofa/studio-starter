@@ -1,0 +1,22 @@
+{
+  "categories": [
+    {
+      "slug": "signature",
+      "name": { "en": "Signature services", "fr": "Services signature" },
+      "items": [
+        { "name": { "en": "Service one", "fr": "Service un" }, "minutes": 180, "price": 150, "from": true, "description": { "en": "One line on what is included. Sample: replace with the client's real menu.", "fr": "Une ligne sur ce qui est inclus. Exemple : remplacez par la vraie carte." } },
+        { "name": { "en": "Service two", "fr": "Service deux" }, "minutes": 120, "price": 110, "from": false, "description": { "en": "One line on what is included.", "fr": "Une ligne sur ce qui est inclus." } },
+        { "name": { "en": "Service three", "fr": "Service trois" }, "minutes": 90, "price": 80, "from": false, "description": { "en": "One line on what is included.", "fr": "Une ligne sur ce qui est inclus." } }
+      ]
+    },
+    {
+      "slug": "care",
+      "name": { "en": "Care & treatments", "fr": "Soins" },
+      "items": [
+        { "name": { "en": "Treatment one", "fr": "Soin un" }, "minutes": 60, "price": 60, "from": false, "description": { "en": "One line on what is included.", "fr": "Une ligne sur ce qui est inclus." } },
+        { "name": { "en": "Treatment two", "fr": "Soin deux" }, "minutes": 45, "price": 45, "from": false, "description": { "en": "One line on what is included.", "fr": "Une ligne sur ce qui est inclus." } },
+        { "name": { "en": "Custom request", "fr": "Demande sur mesure" }, "minutes": null, "price": null, "from": false, "description": { "en": "Priced on request: send a photo of what you would like.", "fr": "Prix sur demande : envoyez une photo de ce que vous souhaitez." } }
+      ]
+    }
+  ]
+}

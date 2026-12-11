@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchAria": "Version française",
+    "notFound": "This page does not exist.",
+    "backHome": "Back to home"
+  },
+  "form": {
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending…",
+    "sent": "Thank you. Your message is on its way and we will reply soon.",
+    "sentEmailApp": "Your email app has opened with your message ready: press Send there.",
+    "unavailable": "Online messages are not available yet. Please call or message us."
+  },
+  "gallery": {
+    "open": "Open photo"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "intro": "How this website handles the information you send.",
+    "paragraphs": [
+      "When you send a form, we receive your name, contact details and message by email. We use them only to answer you and never sell or share them.",
+      "Bookings are handled by the booking app, under its own privacy policy. Replace this text with the salon's own policy."
+    ]
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services & prices",
+    "book": "Book",
+    "gallery": "Gallery",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "cta": "Book now"
+  },
+  "footer": {
+    "tagline": "The salon's promise in one line.",
+    "pages": "Pages",
+    "contact": "Visit & contact"
+  },
+  "units": {
+    "from": "from",
+    "quote": "on request"
+  },
+  "home": {
+    "hero": {
+      "kicker": "Speciality • City",
+      "title": "The salon's promise, in a few words.",
+      "text": "One or two sentences on the experience: the care, the result, how clients feel walking out.",
+      "primary": "Book an appointment",
+      "secondary": "See prices",
+      "imageAlt": "A finished look by the salon"
+    },
+    "menu": {
+      "kicker": "The menu",
+      "title": "Favourites",
+      "all": "All services and prices"
+    },
+    "steps": {
+      "kicker": "Booking",
+      "title": "Three steps, one minute",
+      "items": [
+        {
+          "title": "Choose",
+          "text": "Pick your service: the price and time are shown up front."
+        },
+        {
+          "title": "Pick a time",
+          "text": "See the free slots and choose the one that suits you."
+        },
+        {
+          "title": "Relax",
+          "text": "You get a confirmation and a reminder before your visit."
+        }
+      ]
+    },
+    "gallery": {
+      "kicker": "Recent work",
+      "title": "Fresh from the chair",
+      "all": "Full gallery"
+    },
+    "visit": {
+      "kicker": "Visit",
+      "title": "Find us",
+      "hours": "Hours",
+      "directions": "Directions"
+    }
+  },
+  "services": {
+    "hero": {
+      "kicker": "Services & prices",
+      "title": "The menu",
+      "intro": "Prices and times are shown before you book. Questions? Just ask."
+    },
+    "book": "Book this"
+  },
+  "book": {
+    "hero": {
+      "kicker": "Book",
+      "title": "Book your appointment",
+      "intro": "Choose your service and pick a time that suits you."
+    },
+    "open": "Open the booking page",
+    "newTab": "Opens in a new tab",
+    "none": "Online booking is coming soon. Send a request below and we will confirm your time.",
+    "whatsapp": "Message on WhatsApp",
+    "whatsappText": "Hello! I would like to book an appointment.",
+    "formTitle": "Request an appointment",
+    "service": "Service you would like",
+    "date": "Preferred day and time"
+  },
+  "galleryPage": {
+    "hero": {
+      "kicker": "Gallery",
+      "title": "Our work",
+      "intro": "Recent looks, photographed in the salon."
+    }
+  },
+  "about": {
+    "hero": {
+      "kicker": "About",
+      "title": "Meet the salon",
+      "intro": "The person behind the chair, in one sentence."
+    },
+    "story": {
+      "title": "The story",
+      "paragraphs": [
+        "How it started, in the owner's own words: training, first clients, why this craft.",
+        "What clients can expect today: the welcome, the care, the standards."
+      ]
+    },
+    "promises": {
+      "title": "What you can count on",
+      "items": [
+        "Prices shown before you book",
+        "Clean tools, every client",
+        "Honest advice on what suits you"
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "kicker": "Contact",
+      "title": "Visit or message us",
+      "intro": "Questions about a service, a time or a price: we reply quickly."
+    },
+    "details": "Contact details",
+    "hours": "Hours",
+    "formTitle": "Send a message",
+    "topicLabel": "About",
+    "topics": [
+      "A question",
+      "A booking",
+      "Prices",
+      "Something else"
+    ]
+  }
+}

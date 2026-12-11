@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "skip": "Aller au contenu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "switchAria": "English version",
+    "notFound": "Cette page n'existe pas.",
+    "backHome": "Retour à l'accueil"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "programs": "Programmes",
+    "events": "Événements",
+    "gallery": "Galerie",
+    "involved": "S'impliquer",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "cta": "S'impliquer"
+  },
+  "footer": {
+    "tagline": "Une phrase qui dit qui vous servez et pourquoi.",
+    "pages": "Pages",
+    "contact": "Contact"
+  },
+  "form": {
+    "name": "Votre nom",
+    "email": "Courriel",
+    "phone": "Téléphone (facultatif)",
+    "message": "Message",
+    "send": "Envoyer",
+    "sending": "Envoi…",
+    "sent": "Merci. Votre message est envoyé et nous vous répondrons bientôt.",
+    "sentEmailApp": "Votre application de courriel s'est ouverte avec votre message : appuyez sur Envoyer.",
+    "unavailable": "Les messages en ligne ne sont pas encore disponibles. Appelez-nous ou passez nous voir."
+  },
+  "gallery": {
+    "open": "Ouvrir la photo"
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "intro": "Comment ce site traite les renseignements que vous nous envoyez.",
+    "paragraphs": [
+      "Quand vous envoyez un formulaire, nous recevons votre nom, vos coordonnées et votre message par courriel. Nous les utilisons seulement pour vous répondre, sans jamais les vendre ni les partager.",
+      "Ce site n'utilise pas de témoins publicitaires. Remplacez ce texte par la politique de l'organisme."
+    ]
+  },
+  "home": {
+    "hero": {
+      "kicker": "Quartier • Ville",
+      "title": "Une promesse courte et chaleureuse qui dit ce qui change pour les gens.",
+      "text": "Une ou deux phrases : qui vous servez, ce que vous faites et où. Dans les mots de l'organisme.",
+      "primary": "Voir nos programmes",
+      "secondary": "Devenir bénévole",
+      "imageAlt": "Des membres de la communauté réunis"
+    },
+    "programs": {
+      "kicker": "Ce que nous faisons",
+      "title": "Des programmes au plus près des gens",
+      "more": "En savoir plus"
+    },
+    "involved": {
+      "kicker": "S'impliquer",
+      "title": "Il y a une place pour vous ici",
+      "items": [
+        {
+          "title": "Bénévolat",
+          "text": "Quelques heures par mois pour rencontrer vos voisins."
+        },
+        {
+          "title": "Don",
+          "text": "Chaque don va directement aux programmes."
+        },
+        {
+          "title": "Partenariat",
+          "text": "Entreprises, écoles, groupes religieux : travaillons ensemble."
+        }
+      ],
+      "button": "Trouver comment aider"
+    },
+    "events": {
+      "kicker": "À venir",
+      "title": "Événements",
+      "all": "Tous les événements"
+    },
+    "gallery": {
+      "kicker": "En images",
+      "title": "La vie de la communauté",
+      "all": "Voir la galerie"
+    },
+    "band": {
+      "title": "Besoin d'aide, ou envie d'aider ?",
+      "text": "Écrivez-nous ou appelez : une vraie personne vous répondra.",
+      "button": "Nous joindre"
+    }
+  },
+  "about": {
+    "hero": {
+      "kicker": "À propos",
+      "title": "Notre histoire",
+      "intro": "D'où vient l'organisme, en deux phrases."
+    },
+    "story": {
+      "title": "Les débuts",
+      "paragraphs": [
+        "L'histoire de la fondation dans les mots de l'organisme : le moment, les personnes, les premiers pas.",
+        "Ce qui a grandi depuis, et qui l'organisme sert aujourd'hui."
+      ]
+    },
+    "mission": {
+      "title": "Notre mission",
+      "text": "Une phrase claire sur la raison d'être de l'organisme."
+    },
+    "values": {
+      "title": "Ce qui nous guide",
+      "items": [
+        {
+          "title": "Dignité",
+          "text": "Chacun est accueilli avec respect."
+        },
+        {
+          "title": "Communauté",
+          "text": "Nous agissons ensemble, avec nos voisins."
+        },
+        {
+          "title": "Confiance",
+          "text": "Nous sommes transparents sur notre façon de travailler et de dépenser."
+        }
+      ]
+    },
+    "team": {
+      "title": "Les personnes derrière le travail"
+    }
+  },
+  "programs": {
+    "hero": {
+      "kicker": "Programmes",
+      "title": "Ce que nous faisons",
+      "intro": "Chaque programme, pour qui, et comment y participer."
+    },
+    "join": "Se renseigner sur ce programme"
+  },
+  "events": {
+    "hero": {
+      "kicker": "Événements",
+      "title": "À venir",
+      "intro": "Tout le monde est bienvenu. Dates et lieux ci-dessous."
+    },
+    "none": "Aucun événement à venir pour le moment. Suivez-nous sur les réseaux sociaux.",
+    "details": "Détails"
+  },
+  "galleryPage": {
+    "hero": {
+      "kicker": "Galerie",
+      "title": "En images",
+      "intro": "Des moments de nos programmes et événements."
+    }
+  },
+  "involved": {
+    "hero": {
+      "kicker": "S'impliquer",
+      "title": "Joignez-vous à nous",
+      "intro": "Bénévolat, don ou partenariat : chaque geste compte."
+    },
+    "volunteer": {
+      "title": "Bénévolat",
+      "text": "Parlez-nous un peu de vous et de vos disponibilités. Nous vous rappellerons."
+    },
+    "donate": {
+      "title": "Faire un don",
+      "text": "Votre don va directement aux programmes.",
+      "button": "Donner en ligne",
+      "etransfer": "Virement Interac à"
+    },
+    "partner": {
+      "title": "Devenir partenaire",
+      "text": "Entreprises, écoles, groupes religieux : écrivez-nous avec votre idée."
+    },
+    "formTitle": "Inscription bénévole",
+    "availability": "Quand êtes-vous disponible ?"
+  },
+  "contact": {
+    "hero": {
+      "kicker": "Contact",
+      "title": "Parlons-nous",
+      "intro": "Écrivez, appelez ou passez nous voir. Nous répondons à chaque message."
+    },
+    "details": "Coordonnées",
+    "hours": "Heures d'ouverture",
+    "formTitle": "Envoyer un message",
+    "topicLabel": "Sujet",
+    "topics": [
+      "Une question",
+      "Programmes",
+      "Bénévolat",
+      "Dons",
+      "Autre chose"
+    ]
+  }
+}

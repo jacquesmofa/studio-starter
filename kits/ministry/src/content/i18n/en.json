@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchAria": "Version française",
+    "notFound": "This page does not exist.",
+    "backHome": "Back to home"
+  },
+  "form": {
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending…",
+    "sent": "Thank you. Your message is on its way and we will reply soon.",
+    "sentEmailApp": "Your email app has opened with your message ready: press Send there.",
+    "unavailable": "Online messages are not available yet. Please call or visit us."
+  },
+  "gallery": {
+    "open": "Open photo"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "intro": "How this website handles the information you send us.",
+    "paragraphs": [
+      "When you send a form or a prayer request, we receive it by email. Only the pastoral team reads it, and we never sell or share it.",
+      "This website does not use advertising cookies. Replace this text with the church's own policy."
+    ]
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "sermons": "Sermons",
+    "ministries": "Ministries",
+    "events": "Events",
+    "give": "Give",
+    "contact": "Visit",
+    "privacy": "Privacy",
+    "cta": "Give"
+  },
+  "footer": {
+    "tagline": "The church's welcome in one line.",
+    "pages": "Pages",
+    "contact": "Visit & contact"
+  },
+  "home": {
+    "hero": {
+      "kicker": "Welcome home",
+      "title": "A church family where everyone has a place.",
+      "text": "One or two sentences in the church's own words: who you are and who you would love to welcome.",
+      "primary": "Plan your visit",
+      "secondary": "Watch a sermon",
+      "imageAlt": "The congregation worshipping together"
+    },
+    "times": "Service times",
+    "live": "Watch live",
+    "sermon": {
+      "kicker": "Latest message",
+      "title": "Recent sermon",
+      "all": "All sermons"
+    },
+    "newHere": {
+      "kicker": "New here?",
+      "title": "What to expect on Sunday",
+      "items": [
+        {
+          "title": "Come as you are",
+          "text": "No dress code. Just come."
+        },
+        {
+          "title": "About 90 minutes",
+          "text": "Worship, a message from the Bible, and prayer."
+        },
+        {
+          "title": "Kids are welcome",
+          "text": "Children's classes run during the service."
+        }
+      ],
+      "button": "Plan your visit"
+    },
+    "ministries": {
+      "kicker": "Belong",
+      "title": "Find your place",
+      "all": "All ministries"
+    },
+    "events": {
+      "kicker": "Coming up",
+      "title": "Events",
+      "all": "All events"
+    },
+    "gallery": {
+      "kicker": "Church life",
+      "title": "In pictures"
+    },
+    "give": {
+      "title": "Partner with what God is doing here",
+      "text": "Your generosity keeps the doors open and the ministry growing.",
+      "button": "Give"
+    }
+  },
+  "about": {
+    "hero": {
+      "kicker": "About us",
+      "title": "Who we are",
+      "intro": "The church's story and calling, in two sentences."
+    },
+    "story": {
+      "title": "Our story",
+      "paragraphs": [
+        "How the church began: the people, the place, the first years. In the church's own words.",
+        "Who the church serves today, and its vision for the years ahead."
+      ]
+    },
+    "beliefs": {
+      "title": "What we believe",
+      "items": [
+        {
+          "title": "The Bible",
+          "text": "One sentence in the church's own words."
+        },
+        {
+          "title": "God",
+          "text": "One sentence in the church's own words."
+        },
+        {
+          "title": "Jesus Christ",
+          "text": "One sentence in the church's own words."
+        },
+        {
+          "title": "The Church",
+          "text": "One sentence in the church's own words."
+        }
+      ]
+    },
+    "team": {
+      "title": "Our leaders"
+    }
+  },
+  "sermons": {
+    "hero": {
+      "kicker": "Sermons",
+      "title": "Messages",
+      "intro": "Watch or listen again to recent Sunday messages."
+    },
+    "play": "Play",
+    "watch": "Watch on YouTube",
+    "none": "Sermons will appear here soon."
+  },
+  "ministries": {
+    "hero": {
+      "kicker": "Ministries",
+      "title": "Belong and serve",
+      "intro": "There is a place for every age and every gift."
+    },
+    "join": "Get connected",
+    "leader": "Led by"
+  },
+  "events": {
+    "hero": {
+      "kicker": "Events",
+      "title": "Coming up",
+      "intro": "Services, conferences and gatherings. Everyone is welcome."
+    },
+    "none": "No upcoming events right now. Follow us on social media for news.",
+    "details": "Details"
+  },
+  "give": {
+    "hero": {
+      "kicker": "Give",
+      "title": "Generosity",
+      "intro": "Thank you for supporting the ministry of the church."
+    },
+    "online": {
+      "title": "Give online",
+      "button": "Give now"
+    },
+    "etransfer": {
+      "title": "Interac e-Transfer",
+      "text": "Send to"
+    },
+    "person": {
+      "title": "In person",
+      "text": "During any service, in the offering."
+    },
+    "none": "Giving details are coming soon. Please ask at any service."
+  },
+  "contact": {
+    "hero": {
+      "kicker": "Visit",
+      "title": "Plan your visit",
+      "intro": "Service times, address and how to reach us. We would love to welcome you."
+    },
+    "details": "Contact details",
+    "hours": "Office hours",
+    "times": "Service times",
+    "formTitle": "Send a message or prayer request",
+    "topicLabel": "About",
+    "topics": [
+      "Planning a visit",
+      "Prayer request",
+      "A question",
+      "Something else"
+    ]
+  }
+}

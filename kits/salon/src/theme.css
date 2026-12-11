@@ -1,0 +1,15 @@
+/* Starter tokens (Salon kit): deliberately plain. Replace with the client's own palette and fonts
+   from brand-dna.md before anything else. Colours are "R G B" so Tailwind can add transparency. */
+:root {
+  --ink: 36 29 26;
+  --paper: 252 250 247;
+  --soft: 244 238 232;
+  --line: 226 216 206;
+  --muted: 108 96 88;
+  --brand: 122 74 54;
+  --brand-ink: 255 255 255;
+  --accent: 186 146 88;
+  --radius: 4px;
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}

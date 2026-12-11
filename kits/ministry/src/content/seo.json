@@ -1,0 +1,53 @@
+{
+  "site": {
+    "name": "Church Name",
+    "short": "Church Name",
+    "url": "https://example.org",
+    "description": "Who the church is, when it meets and where, in one welcoming sentence (120–160 characters).",
+    "image": "",
+    "imageAlt": "",
+    "locale": "en_CA"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Church Name | Sunday worship in City",
+      "description": "Who the church is, when it meets and where, in one welcoming sentence. Everyone is welcome (replace, 120–160 chars)."
+    },
+    {
+      "path": "/about",
+      "title": "About us | Church Name",
+      "description": "Our story, what we believe and the leaders who serve the church. Replace with the church's own words (120–160 chars)."
+    },
+    {
+      "path": "/sermons",
+      "title": "Sermons | Church Name",
+      "description": "Watch or listen to recent messages from Sunday services. Replace with the church's own wording (120–160 characters)."
+    },
+    {
+      "path": "/ministries",
+      "title": "Ministries | Church Name",
+      "description": "Children, youth, women, men, worship and outreach: find your place to belong and serve. Replace (120–160 characters)."
+    },
+    {
+      "path": "/events",
+      "title": "Events | Church Name",
+      "description": "Upcoming services, conferences and gatherings, with dates, times and places. Replace with real wording (120–160)."
+    },
+    {
+      "path": "/give",
+      "title": "Give | Church Name",
+      "description": "Support the church's ministry online, by e-Transfer or in person. Replace with the church's own wording (120–160)."
+    },
+    {
+      "path": "/contact",
+      "title": "Contact and visit | Church Name",
+      "description": "Service times, address, directions and how to reach us. We would love to welcome you. Replace (120–160 characters)."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy | Church Name",
+      "description": "How this website handles the information you send through its forms (replace with the church's own policy)."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Salon Name",
+  "logo": "",
+  "heroImage": "",
+  "languages": [
+    "en"
+  ],
+  "contact": {
+    "email": "hello@example.org",
+    "phone": "",
+    "address": "",
+    "mapUrl": "",
+    "hours": "Tue–Fri 10:00–19:00\nSat 9:00–17:00\nSun–Mon closed"
+  },
+  "whatsapp": "",
+  "booking": {
+    "url": "",
+    "embed": false
+  },
+  "owner": {
+    "name": "Owner name",
+    "photo": ""
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "ri-instagram-line"
+    },
+    {
+      "label": "TikTok",
+      "url": "",
+      "icon": "ri-tiktok-fill"
+    },
+    {
+      "label": "Facebook",
+      "url": "",
+      "icon": "ri-facebook-fill"
+    }
+  ],
+  "forms": {
+    "web3formsKey": ""
+  }
+}

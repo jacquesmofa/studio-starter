@@ -1,0 +1,68 @@
+{
+  "name": "Church Name",
+  "logo": "",
+  "heroImage": "",
+  "languages": [
+    "en"
+  ],
+  "contact": {
+    "email": "hello@example.org",
+    "phone": "",
+    "address": "",
+    "mapUrl": "",
+    "hours": "Office: Tue–Thu 10:00–16:00"
+  },
+  "services": [
+    {
+      "day": {
+        "en": "Sunday",
+        "fr": "Dimanche"
+      },
+      "time": "10:00",
+      "label": {
+        "en": "Worship service",
+        "fr": "Culte"
+      }
+    },
+    {
+      "day": {
+        "en": "Wednesday",
+        "fr": "Mercredi"
+      },
+      "time": "19:00",
+      "label": {
+        "en": "Prayer & Bible study",
+        "fr": "Prière et étude biblique"
+      }
+    }
+  ],
+  "livestream": "",
+  "give": {
+    "url": "",
+    "etransfer": "",
+    "note": {
+      "en": "Charitable receipts are issued for gifts of $20 or more (replace with the church's real policy).",
+      "fr": "Des reçus fiscaux sont émis pour les dons de 20 $ et plus (remplacez par la vraie politique)."
+    }
+  },
+  "socials": [
+    {
+      "label": "YouTube",
+      "url": "",
+      "icon": "ri-youtube-fill"
+    },
+    {
+      "label": "Facebook",
+      "url": "",
+      "icon": "ri-facebook-fill"
+    },
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "ri-instagram-line"
+    }
+  ],
+  "forms": {
+    "web3formsKey": ""
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "skip": "Aller au contenu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "switchAria": "English version",
+    "notFound": "Cette page n'existe pas.",
+    "backHome": "Retour à l'accueil"
+  },
+  "form": {
+    "name": "Votre nom",
+    "email": "Courriel",
+    "phone": "Téléphone (facultatif)",
+    "message": "Message",
+    "send": "Envoyer",
+    "sending": "Envoi…",
+    "sent": "Merci. Votre message est envoyé et nous vous répondrons bientôt.",
+    "sentEmailApp": "Votre application de courriel s'est ouverte avec votre message : appuyez sur Envoyer.",
+    "unavailable": "Les messages en ligne ne sont pas encore disponibles. Appelez-nous ou écrivez-nous."
+  },
+  "gallery": {
+    "open": "Ouvrir la photo"
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "intro": "Comment ce site traite les renseignements que vous envoyez.",
+    "paragraphs": [
+      "Quand vous envoyez un formulaire, nous recevons votre nom, vos coordonnées et votre message par courriel. Nous les utilisons seulement pour vous répondre, sans jamais les vendre ni les partager.",
+      "Les réservations passent par l'application de réservation, selon sa propre politique. Remplacez ce texte par la politique du salon."
+    ]
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services et prix",
+    "book": "Réserver",
+    "gallery": "Galerie",
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "cta": "Réserver"
+  },
+  "footer": {
+    "tagline": "La promesse du salon en une ligne.",
+    "pages": "Pages",
+    "contact": "Visite et contact"
+  },
+  "units": {
+    "from": "à partir de",
+    "quote": "sur demande"
+  },
+  "home": {
+    "hero": {
+      "kicker": "Spécialité • Ville",
+      "title": "La promesse du salon, en quelques mots.",
+      "text": "Une ou deux phrases sur l'expérience : le soin, le résultat, ce que la cliente ressent en repartant.",
+      "primary": "Prendre rendez-vous",
+      "secondary": "Voir les prix",
+      "imageAlt": "Une coiffure réalisée au salon"
+    },
+    "menu": {
+      "kicker": "La carte",
+      "title": "Les favoris",
+      "all": "Tous les services et prix"
+    },
+    "steps": {
+      "kicker": "Réservation",
+      "title": "Trois étapes, une minute",
+      "items": [
+        {
+          "title": "Choisir",
+          "text": "Choisissez votre service : le prix et la durée sont affichés d'avance."
+        },
+        {
+          "title": "Choisir l'heure",
+          "text": "Voyez les plages libres et choisissez celle qui vous convient."
+        },
+        {
+          "title": "Profiter",
+          "text": "Vous recevez une confirmation et un rappel avant votre visite."
+        }
+      ]
+    },
+    "gallery": {
+      "kicker": "Réalisations récentes",
+      "title": "Tout juste sorties du fauteuil",
+      "all": "Toute la galerie"
+    },
+    "visit": {
+      "kicker": "Visite",
+      "title": "Nous trouver",
+      "hours": "Heures",
+      "directions": "Itinéraire"
+    }
+  },
+  "services": {
+    "hero": {
+      "kicker": "Services et prix",
+      "title": "La carte",
+      "intro": "Les prix et durées sont affichés avant la réservation. Une question ? Demandez-nous."
+    },
+    "book": "Réserver"
+  },
+  "book": {
+    "hero": {
+      "kicker": "Réserver",
+      "title": "Prendre rendez-vous",
+      "intro": "Choisissez votre service et l'heure qui vous convient."
+    },
+    "open": "Ouvrir la page de réservation",
+    "newTab": "S'ouvre dans un nouvel onglet",
+    "none": "La réservation en ligne arrive bientôt. Envoyez une demande ci-dessous et nous confirmerons votre heure.",
+    "whatsapp": "Écrire sur WhatsApp",
+    "whatsappText": "Bonjour ! J'aimerais prendre rendez-vous.",
+    "formTitle": "Demander un rendez-vous",
+    "service": "Service souhaité",
+    "date": "Jour et heure préférés"
+  },
+  "galleryPage": {
+    "hero": {
+      "kicker": "Galerie",
+      "title": "Nos réalisations",
+      "intro": "Des créations récentes, photographiées au salon."
+    }
+  },
+  "about": {
+    "hero": {
+      "kicker": "À propos",
+      "title": "Découvrez le salon",
+      "intro": "La personne derrière le fauteuil, en une phrase."
+    },
+    "story": {
+      "title": "L'histoire",
+      "paragraphs": [
+        "Les débuts, dans les mots de la propriétaire : formation, premières clientes, pourquoi ce métier.",
+        "Ce que les clientes peuvent attendre aujourd'hui : l'accueil, le soin, les exigences."
+      ]
+    },
+    "promises": {
+      "title": "Ce sur quoi vous pouvez compter",
+      "items": [
+        "Les prix affichés avant la réservation",
+        "Des outils propres pour chaque cliente",
+        "Des conseils honnêtes sur ce qui vous va"
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "kicker": "Contact",
+      "title": "Venez nous voir ou écrivez-nous",
+      "intro": "Une question sur un service, une heure ou un prix : nous répondons vite."
+    },
+    "details": "Coordonnées",
+    "hours": "Heures",
+    "formTitle": "Envoyer un message",
+    "topicLabel": "Sujet",
+    "topics": [
+      "Une question",
+      "Une réservation",
+      "Les prix",
+      "Autre chose"
+    ]
+  }
+}

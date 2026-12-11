@@ -1,0 +1,7 @@
+{
+  "people": [
+    { "name": "Full name", "role": { "en": "Executive Director", "fr": "Directrice générale" }, "photo": "", "bio": { "en": "Two sentences about this person and why they do this work.", "fr": "Deux phrases sur cette personne et la raison de son engagement." } },
+    { "name": "Full name", "role": { "en": "Program Coordinator", "fr": "Coordonnateur des programmes" }, "photo": "", "bio": { "en": "Two sentences about this person and why they do this work.", "fr": "Deux phrases sur cette personne et la raison de son engagement." } },
+    { "name": "Full name", "role": { "en": "Board Chair", "fr": "Présidente du conseil" }, "photo": "", "bio": { "en": "Two sentences about this person and why they do this work.", "fr": "Deux phrases sur cette personne et la raison de son engagement." } }
+  ]
+}

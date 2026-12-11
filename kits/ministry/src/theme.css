@@ -1,0 +1,15 @@
+/* Starter tokens (Ministry kit): deliberately plain. Replace with the client's own palette and fonts
+   from brand-dna.md before anything else. Colours are "R G B" so Tailwind can add transparency. */
+:root {
+  --ink: 22 27 45;
+  --paper: 250 249 246;
+  --soft: 239 238 232;
+  --line: 219 216 206;
+  --muted: 88 92 106;
+  --brand: 32 46 92;
+  --brand-ink: 255 255 255;
+  --accent: 196 154 60;
+  --radius: 2px;
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}

@@ -1,0 +1,12 @@
+{
+  "site": { "name": "Salon Name", "short": "Salon Name", "url": "https://example.org", "description": "What the salon does, its speciality and where it is, in one sentence (120–160 characters).", "image": "", "imageAlt": "", "locale": "en_CA" },
+  "pages": [
+    { "path": "/", "title": "Salon Name | Speciality in City", "description": "What the salon does, its speciality and where it is, in one sentence. Book online (replace, 120–160 characters)." },
+    { "path": "/services", "title": "Services and prices | Salon Name", "description": "Every service with its price and time, so you know before you book. Replace with the salon's own wording (120–160)." },
+    { "path": "/book", "title": "Book an appointment | Salon Name", "description": "Choose your service and pick a time online in a minute. Replace with the salon's own wording (120–160 characters)." },
+    { "path": "/gallery", "title": "Gallery | Salon Name", "description": "Real work by the salon: recent looks and finished styles. Replace with the salon's own wording (120–160 characters)." },
+    { "path": "/about", "title": "About | Salon Name", "description": "Meet the person behind the chair: their story, training and what clients can expect. Replace (120–160 characters)." },
+    { "path": "/contact", "title": "Contact and hours | Salon Name", "description": "Address, opening hours, phone and messages. We reply quickly. Replace with the salon's own wording (120–160)." },
+    { "path": "/privacy", "title": "Privacy | Salon Name", "description": "How this website handles the information you send through its forms (replace with the salon's own policy)." }
+  ]
+}

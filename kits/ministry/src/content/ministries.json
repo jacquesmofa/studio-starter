@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "title": { "en": "Children", "fr": "Enfants" }, "text": { "en": "Safe, joyful classes for kids during the Sunday service.", "fr": "Des classes sûres et joyeuses pour les enfants pendant le culte." }, "leader": "", "image": "", "imageAlt": { "en": "Children's class", "fr": "Classe des enfants" } },
+    { "title": { "en": "Youth", "fr": "Jeunesse" }, "text": { "en": "Friday nights for teens: worship, questions and friendship.", "fr": "Les vendredis soirs pour les ados : louange, questions et amitié." }, "leader": "", "image": "", "imageAlt": { "en": "Youth group", "fr": "Groupe de jeunes" } },
+    { "title": { "en": "Women", "fr": "Femmes" }, "text": { "en": "Fellowship, prayer and study for women of every age.", "fr": "Communion, prière et étude pour les femmes de tous âges." }, "leader": "", "image": "", "imageAlt": { "en": "Women's fellowship", "fr": "Rencontre des femmes" } },
+    { "title": { "en": "Men", "fr": "Hommes" }, "text": { "en": "Breakfasts and brotherhood, once a month.", "fr": "Déjeuners et fraternité, une fois par mois." }, "leader": "", "image": "", "imageAlt": { "en": "Men's breakfast", "fr": "Déjeuner des hommes" } },
+    { "title": { "en": "Music & worship", "fr": "Musique et louange" }, "text": { "en": "Singers and musicians who lead the church in worship.", "fr": "Chantres et musiciens qui conduisent l'église dans la louange." }, "leader": "", "image": "", "imageAlt": { "en": "Worship team", "fr": "Équipe de louange" } },
+    { "title": { "en": "Outreach", "fr": "Évangélisation et entraide" }, "text": { "en": "Serving the neighbourhood: food, visits and care.", "fr": "Servir le quartier : nourriture, visites et soutien." }, "leader": "", "image": "", "imageAlt": { "en": "Outreach team", "fr": "Équipe d'entraide" } }
+  ]
+}
